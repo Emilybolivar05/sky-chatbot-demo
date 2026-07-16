@@ -1,0 +1,555 @@
+CATEGORIA: mascota
+
+PREGUNTA_ES:
+¿Puedo viajar con mi mascota?
+
+PREGUNTA_EN:
+Can I travel with my pet?
+
+RESPUESTA_ES:
+Sí. SANSA permite viajar con perros y gatos mediante el pago de una tarifa adicional. Las mascotas deben viajar dentro de un transportador seguro.
+
+RESPUESTA_EN:
+Yes. SANSA allows dogs and cats to travel with an additional fee. Pets must travel inside a secure carrier.
+
+
+PREGUNTA_ES:
+¿Cuál es el peso máximo permitido para mascotas?
+
+PREGUNTA_EN:
+What is the maximum weight allowed for pets?
+
+RESPUESTA_ES:
+Las mascotas pueden tener un peso máximo de 40 kg, sujeto a disponibilidad de espacio en la aeronave.
+
+RESPUESTA_EN:
+Pets can have a maximum weight of 40 kg, subject to space availability on the aircraft.
+
+
+PREGUNTA_ES:
+¿Qué documentos necesito para viajar con mi mascota?
+
+PREGUNTA_EN:
+What documents do I need to travel with my pet?
+
+RESPUESTA_ES:
+Debes presentar el carné o registro de vacunación y evidencia de buena salud de la mascota.
+
+RESPUESTA_EN:
+You must provide vaccination records and proof of good health for your pet.
+
+
+PREGUNTA_ES:
+¿Los perros guía pueden viajar?
+
+PREGUNTA_EN:
+Are guide dogs allowed to travel?
+
+RESPUESTA_ES:
+Sí. Los perros guía y perros de apoyo psiquiátrico pueden viajar sin costo adicional si cuentan con la documentación correspondiente y utilizan arnés de servicio.
+
+RESPUESTA_EN:
+Yes. Guide dogs and psychiatric support dogs can travel free of charge with the required documentation and a service harness.
+
+
+PREGUNTA_ES:
+¿La mascota cuenta como artículo personal?
+
+PREGUNTA_EN:
+Does the pet count as a personal item?
+
+RESPUESTA_ES:
+No. Las mascotas deben viajar dentro de un transportador y no están incluidas dentro del artículo personal permitido.
+
+RESPUESTA_EN:
+No. Pets must travel inside a carrier and are not included in the allowed personal item allowance.
+
+
+
+CATEGORIA: equipaje
+
+PREGUNTA_ES:
+¿Qué puedo llevar como equipaje de mano?
+
+PREGUNTA_EN:
+What can I bring as carry-on baggage?
+
+RESPUESTA_ES:
+Cada pasajero puede llevar un artículo personal con dimensiones máximas de 30 x 50 x 20 cm y un peso máximo de 4.5 kg (10 libras).
+
+RESPUESTA_EN:
+Each passenger may carry one personal item with maximum dimensions of 30 x 50 x 20 cm and a maximum weight of 4.5 kg (10 lbs).
+
+
+PREGUNTA_ES:
+¿Qué pasa si mi equipaje de mano pesa más de 10 libras?
+
+PREGUNTA_EN:
+What happens if my carry-on baggage exceeds 10 lbs?
+
+RESPUESTA_ES:
+Si excede las 10 libras se aplicará un cargo adicional hasta un máximo de 15 libras. Si supera las 15 libras deberá registrarse como equipaje documentado.
+
+RESPUESTA_EN:
+If it exceeds 10 lbs, an additional fee will apply up to a maximum of 15 lbs. Anything over 15 lbs must be checked as baggage.
+
+
+PREGUNTA_ES:
+¿Cuáles son las dimensiones permitidas para equipaje documentado?
+
+PREGUNTA_EN:
+What are the allowed dimensions for checked baggage?
+
+RESPUESTA_ES:
+El equipaje documentado debe tener dimensiones máximas de 76 x 46 x 34 cm.
+
+RESPUESTA_EN:
+Checked baggage must have maximum dimensions of 76 x 46 x 34 cm.
+
+
+PREGUNTA_ES:
+¿SANSA se responsabiliza por objetos de valor en el equipaje documentado?
+
+PREGUNTA_EN:
+Is SANSA responsible for valuables in checked baggage?
+
+RESPUESTA_ES:
+No. Se recomienda transportar objetos de valor como dinero, joyas, computadoras, cámaras, medicamentos y documentos importantes dentro del equipaje de mano.
+
+RESPUESTA_EN:
+No. It is recommended to carry valuables such as money, jewelry, computers, cameras, medication, and important documents in your carry-on baggage.
+
+PREGUNTA_ES:
+¿Qué artículos no recomienda documentar SANSA?
+
+PREGUNTA_EN:
+Which items does SANSA recommend not checking?
+
+RESPUESTA_ES:
+No se recomienda documentar dinero, joyas, computadoras, cámaras, medicamentos, documentos legales ni otros artículos de valor.
+
+RESPUESTA_EN:
+SANSA recommends not checking money, jewelry, computers, cameras, medication, legal documents, or other valuable items.
+
+
+PREGUNTA_ES:
+¿Qué pasa si mi equipaje se pierde?
+
+PREGUNTA_EN:
+What happens if my baggage is lost?
+
+RESPUESTA_ES:
+SANSA puede responder por la pérdida de equipaje facturado, pero la compensación normalmente no excederá el valor del segmento afectado.
+
+RESPUESTA_EN:
+SANSA may be responsible for checked baggage loss, but compensation will normally not exceed the value of the affected segment.
+
+CATEGORIA: documentos
+
+PREGUNTA_ES:
+¿Qué documento necesito si soy costarricense?
+
+PREGUNTA_EN:
+What documents do I need if I am Costa Rican?
+
+RESPUESTA_ES:
+Debes presentar una cédula de identidad, cédula de menor o algún documento legal válido.
+
+RESPUESTA_EN:
+You must present a national identity card, minor's identity card, or another valid legal document.
+
+
+PREGUNTA_ES:
+¿Qué documento necesito si soy extranjero?
+
+PREGUNTA_EN:
+What documents do I need if I am a foreigner?
+
+RESPUESTA_ES:
+Debes presentar un pasaporte vigente.
+
+RESPUESTA_EN:
+You must present a valid passport.
+
+
+PREGUNTA_ES:
+¿Puedo viajar con licencia de conducir como identificación?
+
+PREGUNTA_EN:
+Can I travel with a driver's license as identification?
+
+RESPUESTA_ES:
+No. Especialmente en Liberia, solo se acepta cédula de identidad, pasaporte o cédula de menor como documento válido de identificación.
+
+RESPUESTA_EN:
+No. Especially in Liberia, only a national identity card, passport, or minor's identity card is accepted as valid identification.
+
+PREGUNTA_ES:
+¿Los boletos son transferibles?
+
+PREGUNTA_EN:
+Are tickets transferable?
+
+RESPUESTA_ES:
+No. Los boletos son personales, no transferibles, no endosables y no se permiten cambios de nombre.
+
+RESPUESTA_EN:
+No. Tickets are personal, non-transferable, non-endorsable, and name changes are not permitted.
+
+
+PREGUNTA_ES:
+¿SANSA permite transportar materiales peligrosos?
+
+PREGUNTA_EN:
+Does SANSA allow hazardous materials?
+
+RESPUESTA_ES:
+No. Está prohibido transportar aerosoles, materiales inflamables, explosivos, sustancias tóxicas, corrosivas, objetos punzocortantes y otros materiales peligrosos.
+
+RESPUESTA_EN:
+No. The transportation of aerosols, flammable materials, explosives, toxic substances, corrosives, sharp objects, and other hazardous materials is prohibited.
+
+
+CATEGORIA: cancelaciones
+
+PREGUNTA_ES:
+¿Qué pasa si SANSA cancela mi vuelo?
+
+PREGUNTA_EN:
+What happens if SANSA cancels my flight?
+
+RESPUESTA_ES:
+Puedes optar por un reembolso, cambio de fecha, cambio de horario o un crédito válido por 6 meses.
+
+RESPUESTA_EN:
+You can choose a refund, date change, time change, or a credit valid for 6 months.
+
+
+PREGUNTA_ES:
+¿Qué pasa si mi vuelo se ve afectado por el clima?
+
+PREGUNTA_EN:
+What happens if my flight is affected by weather?
+
+RESPUESTA_ES:
+No aplica reembolso. Puedes solicitar un cambio de fecha, cambio de horario o un crédito válido por 6 meses.
+
+RESPUESTA_EN:
+No refund applies. You can request a date change, time change, or a credit valid for 6 months.
+
+
+PREGUNTA_ES:
+¿Qué pasa si pierdo mi vuelo por un retraso internacional?
+
+PREGUNTA_EN:
+What happens if I miss my flight due to an international delay?
+
+RESPUESTA_ES:
+Se considera No Show y perderás tu boleto.
+
+RESPUESTA_EN:
+It will be considered a no-show and you will lose your ticket.
+
+
+PREGUNTA_ES:
+¿Puedo cancelar mi reserva?
+
+PREGUNTA_EN:
+Can I cancel my reservation?
+
+RESPUESTA_ES:
+Sí. Las condiciones dependen de la tarifa adquirida. Las cancelaciones deben realizarse al menos 72 horas antes del vuelo.
+
+RESPUESTA_EN:
+Yes. Conditions depend on the fare purchased. Cancellations must be made at least 72 hours before the flight.
+
+
+PREGUNTA_ES:
+¿Puedo solicitar un reembolso?
+
+PREGUNTA_EN:
+Can I request a refund?
+
+RESPUESTA_ES:
+Depende de la tarifa adquirida, la fecha del viaje y el canal de compra utilizado.
+
+RESPUESTA_EN:
+It depends on the fare purchased, travel date, and purchase channel.
+
+CATEGORIA: pasajeros
+
+PREGUNTA_ES:
+¿Puedo viajar embarazada?
+
+PREGUNTA_EN:
+Can I travel while pregnant?
+
+RESPUESTA_ES:
+Si faltan menos de 60 días para la fecha probable de parto, se requiere un certificado médico con una vigencia máxima de 5 días.
+
+RESPUESTA_EN:
+If you are less than 60 days away from your due date, a medical certificate valid for a maximum of 5 days is required.
+
+
+PREGUNTA_ES:
+¿Puedo viajar después de dar a luz?
+
+PREGUNTA_EN:
+Can I travel after giving birth?
+
+RESPUESTA_ES:
+No. Las pasajeras no pueden viajar dentro de los primeros 7 días después del parto, salvo que presenten un certificado médico que confirme que pueden viajar.
+
+RESPUESTA_EN:
+No. Female passengers cannot travel within 7 days after giving birth unless they have a medical certificate confirming they are able to travel.
+
+
+PREGUNTA_ES:
+¿Los bebés necesitan boleto?
+
+PREGUNTA_EN:
+Do infants need a ticket?
+
+RESPUESTA_ES:
+Los infantes pueden viajar en brazos de un adulto. Si ocupan asiento propio, deberá adquirirse un boleto regular.
+
+RESPUESTA_EN:
+Infants may travel on an adult's lap. If they require their own seat, a regular ticket must be purchased.
+
+
+PREGUNTA_ES:
+¿Qué pasa con niños mayores de 2 años?
+
+PREGUNTA_EN:
+What about children over 2 years old?
+
+RESPUESTA_ES:
+Los niños mayores de 2 años requieren un asiento y pagan la tarifa regular.
+
+RESPUESTA_EN:
+Children over 2 years old require a seat and pay the regular fare.
+
+
+PREGUNTA_ES:
+¿Los niños menores de 12 años pueden viajar solos?
+
+CATEGORIA: servicios
+
+PREGUNTA_ES:
+¿Puedo transportar equipo deportivo?
+
+PREGUNTA_EN:
+Can I bring sports equipment?
+
+RESPUESTA_ES:
+Sí. SANSA permite transportar equipos deportivos con un cargo adicional desde USD $40 más impuestos por vuelo.
+
+RESPUESTA_EN:
+Yes. SANSA allows sports equipment with an additional charge starting at USD $40 plus taxes per flight.
+
+
+PREGUNTA_ES:
+¿Qué equipos deportivos están permitidos?
+
+PREGUNTA_EN:
+What sports equipment is allowed?
+
+RESPUESTA_ES:
+Se permiten equipos de pesca, golf, buceo, arquería, bicicletas y tablas de surf.
+
+RESPUESTA_EN:
+Allowed equipment includes fishing, golf, diving, archery, bicycles, and surfboards.
+
+
+PREGUNTA_ES:
+¿Puedo transportar bicicletas?
+
+PREGUNTA_EN:
+Are bicycles allowed?
+
+RESPUESTA_ES:
+Sí. SANSA permite transportar bicicletas. Deben viajar con las ruedas desmontadas y dentro de un estuche adecuado para su transporte.
+
+RESPUESTA_EN:
+Yes. SANSA allows bicycles. Wheels must be removed and the bicycle must be transported inside an appropriate case.
+
+
+PREGUNTA_ES:
+¿Qué equipos deportivos no están permitidos?
+
+PREGUNTA_EN:
+Which sports equipment is not allowed?
+
+RESPUESTA_ES:
+No se permiten tablas de windsurf, kayaks ni tanques de buceo.
+
+RESPUESTA_EN:
+Windsurf boards, kayaks, and scuba tanks are not allowed.
+
+CATEGORIA: checkin
+
+PREGUNTA_ES:
+¿Con cuánto tiempo de anticipación debo llegar para un vuelo nacional?
+
+PREGUNTA_EN:
+How far in advance should I arrive for a domestic flight?
+
+RESPUESTA_ES:
+Debes presentarte al menos 60 minutos antes de la salida del vuelo.
+
+RESPUESTA_EN:
+You must arrive at least 60 minutes before the flight departure.
+
+
+PREGUNTA_ES:
+¿Con cuánto tiempo de anticipación debo llegar para un vuelo internacional?
+
+PREGUNTA_EN:
+How far in advance should I arrive for an international flight?
+
+RESPUESTA_ES:
+Debes presentarte al menos 120 minutos antes de la salida del vuelo.
+
+RESPUESTA_EN:
+You must arrive at least 120 minutes before the flight departure.
+
+
+PREGUNTA_ES:
+¿Qué pasa si llego tarde al aeropuerto?
+
+PREGUNTA_EN:
+What happens if I arrive late at the airport?
+
+RESPUESTA_ES:
+Se considera No Show, perderás tu boleto y deberás adquirir uno nuevo.
+
+RESPUESTA_EN:
+It will be considered a no-show, you will lose your ticket, and you will need to purchase a new ticket.
+
+
+PREGUNTA_ES:
+¿SANSA se responsabiliza por conexiones perdidas?
+
+PREGUNTA_EN:
+Is SANSA responsible for missed connections?
+
+RESPUESTA_ES:
+No. Se recomienda dejar al menos 5 horas entre vuelos de conexión para evitar inconvenientes.
+
+RESPUESTA_EN:
+No. It is recommended to allow at least 5 hours between connecting flights to avoid inconveniences.
+
+PREGUNTA_EN:
+Can children under 12 travel alone?
+
+RESPUESTA_ES:
+No. Los menores de 12 años deben viajar acompañados por un adulto o contar con una autorización escrita firmada por ambos padres.
+
+RESPUESTA_EN:
+No. Children under 12 must travel with a parent or have written authorization signed by both parents.
+
+CATEGORIA: servicios
+
+PREGUNTA_ES:
+¿Puedo transportar equipo deportivo?
+
+PREGUNTA_EN:
+Can I bring sports equipment?
+
+RESPUESTA_ES:
+Sí. SANSA permite transportar equipos deportivos con un cargo adicional desde USD $40 más impuestos por vuelo.
+
+RESPUESTA_EN:
+Yes. SANSA allows sports equipment with an additional charge starting at USD $40 plus taxes per flight.
+
+
+PREGUNTA_ES:
+¿Qué equipos deportivos están permitidos?
+
+PREGUNTA_EN:
+What sports equipment is allowed?
+
+RESPUESTA_ES:
+Se permiten equipos de pesca, golf, buceo, arquería, bicicletas y tablas de surf.
+
+RESPUESTA_EN:
+Allowed equipment includes fishing, golf, diving, archery, bicycles, and surfboards.
+
+
+PREGUNTA_ES:
+¿Puedo transportar bicicletas?
+
+PREGUNTA_EN:
+Are bicycles allowed?
+
+RESPUESTA_ES:
+Sí. SANSA permite transportar bicicletas. Deben viajar con las ruedas desmontadas y dentro de un estuche adecuado para su transporte.
+
+RESPUESTA_EN:
+Yes. SANSA allows bicycles. Wheels must be removed and the bicycle must be transported inside an appropriate case.
+
+
+PREGUNTA_ES:
+¿Qué equipos deportivos no están permitidos?
+
+PREGUNTA_EN:
+Which sports equipment is not allowed?
+
+RESPUESTA_ES:
+No se permiten tablas de windsurf, kayaks ni tanques de buceo.
+
+RESPUESTA_EN:
+Windsurf boards, kayaks, and scuba tanks are not allowed.
+
+CATEGORIA: checkin
+
+PREGUNTA_ES:
+¿Con cuánto tiempo de anticipación debo llegar para un vuelo nacional?
+
+PREGUNTA_EN:
+How far in advance should I arrive for a domestic flight?
+
+RESPUESTA_ES:
+Debes presentarte al menos 60 minutos antes de la salida del vuelo.
+
+RESPUESTA_EN:
+You must arrive at least 60 minutes before the flight departure.
+
+
+PREGUNTA_ES:
+¿Con cuánto tiempo de anticipación debo llegar para un vuelo internacional?
+
+PREGUNTA_EN:
+How far in advance should I arrive for an international flight?
+
+RESPUESTA_ES:
+Debes presentarte al menos 120 minutos antes de la salida del vuelo.
+
+RESPUESTA_EN:
+You must arrive at least 120 minutes before the flight departure.
+
+
+PREGUNTA_ES:
+¿Qué pasa si llego tarde al aeropuerto?
+
+PREGUNTA_EN:
+What happens if I arrive late at the airport?
+
+RESPUESTA_ES:
+Se considera No Show, perderás tu boleto y deberás adquirir uno nuevo.
+
+RESPUESTA_EN:
+It will be considered a no-show, you will lose your ticket, and you will need to purchase a new ticket.
+
+
+PREGUNTA_ES:
+¿SANSA se responsabiliza por conexiones perdidas?
+
+PREGUNTA_EN:
+Is SANSA responsible for missed connections?
+
+RESPUESTA_ES:
+No. Se recomienda dejar al menos 5 horas entre vuelos de conexión para evitar inconvenientes.
+
+RESPUESTA_EN:
+No. It is recommended to allow at least 5 hours between connecting flights to avoid inconveniences.

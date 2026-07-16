@@ -1,0 +1,25 @@
+[
+    {
+        "origen":"San José",
+        "destino":"Managua",
+        "codigo":"SJO-MGA",
+        "duracion":"1h 05m",
+        "frecuencia":"Lunes, Miércoles y Viernes",
+        "salidas":[
+            "08:00",
+            "15:30"
+        ]
+    },
+
+    {
+        "origen":"San José",
+        "destino":"Drake",
+        "codigo":"SJO-DRK",
+        "duracion":"50 min",
+        "frecuencia":"Todos los días",
+        "salidas":[
+            "07:00",
+            "13:30"
+        ]
+    }
+]

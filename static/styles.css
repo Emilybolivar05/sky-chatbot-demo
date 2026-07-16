@@ -1,0 +1,1733 @@
+
+/* =========================
+   GENERAL
+========================= */
+
+
+*{
+
+box-sizing:border-box;
+
+}
+
+
+body{
+
+margin:0;
+
+font-family:Arial, Helvetica, sans-serif;
+
+background:
+
+linear-gradient(
+180deg,
+#ffffff 0%,
+#eaf4ff 100%
+);
+
+color:#0A2A43;
+
+}
+
+
+
+/* =========================
+   HEADER
+========================= */
+
+
+header{
+
+height:80px;
+
+background:white;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 70px;
+
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+}
+
+
+.logo{
+
+font-size:28px;
+
+font-weight:bold;
+
+color:#0A2A43;
+
+}
+
+
+nav a{
+
+margin-left:30px;
+
+text-decoration:none;
+
+color:#0A2A43;
+
+font-weight:600;
+
+cursor:pointer;
+
+}
+
+
+.nav-dropdown::after{
+
+content:"  ▾";
+
+font-size:12px;
+
+margin-left:5px;
+
+opacity:.6;
+
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+
+.hero{
+
+text-align:center;
+
+padding:120px 20px;
+
+background:transparent;
+
+animation:fadeHero 1s ease;
+
+}
+
+
+@keyframes fadeHero{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+.hero h1{
+
+
+font-size:48px;
+
+
+margin-bottom:20px;
+
+
+}
+
+
+
+.hero p{
+
+
+font-size:20px;
+
+
+color:#555;
+
+
+}
+
+
+
+
+.hero button{
+
+
+margin-top:30px;
+
+
+background:#0A2A43;
+
+
+color:white;
+
+
+border:none;
+
+
+padding:15px 35px;
+
+
+border-radius:30px;
+
+
+font-size:16px;
+
+
+}
+
+
+
+
+
+/* =========================
+   CARDS
+========================= */
+
+
+.cards{
+
+
+display:flex;
+
+
+justify-content:center;
+
+
+gap:30px;
+
+
+padding:50px;
+
+
+
+}
+
+
+
+.cards div{
+
+
+background:white;
+
+
+width:250px;
+
+
+padding:30px;
+
+
+border-radius:20px;
+
+
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+
+}
+
+
+
+
+/* =========================
+   CHAT BUTTON
+========================= */
+
+
+#chat-button{
+
+
+position:fixed;
+right:35px;
+bottom:35px;
+
+width:70px;
+height:70px;
+
+
+border-radius:50%;
+
+
+background:#0A2A43;
+color:white;
+
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+
+font-size:32px;
+
+
+cursor:pointer;
+
+
+box-shadow:0 5px 20px rgba(0,0,0,.25);
+
+animation:pulse 2s infinite;
+
+
+}
+/* =========================
+ FORMULARIO CONTACTO
+========================= */
+
+
+.contact-form{
+
+
+background:#f4f7fb;
+
+padding:15px;
+
+border-radius:15px;
+
+margin-top:10px;
+
+
+}
+
+
+
+.contact-form h3{
+
+
+margin-top:0;
+
+font-size:16px;
+
+
+}
+
+
+
+.contact-form input,
+.contact-form textarea{
+
+
+width:100%;
+
+padding:10px;
+
+margin-bottom:10px;
+
+border-radius:10px;
+
+border:1px solid #ccc;
+
+
+}
+
+
+
+.contact-form textarea{
+
+height:80px;
+
+resize:none;
+
+}
+
+
+
+.contact-form button{
+
+
+width:100%;
+
+padding:12px;
+
+border:none;
+
+border-radius:10px;
+
+background:#0A2A43;
+
+color:white;
+
+cursor:pointer;
+
+
+}
+
+
+
+
+
+/* =========================
+   CHAT WINDOW
+========================= */
+
+
+#chat-window{
+
+position:fixed;
+
+right:35px;
+
+bottom:120px;
+
+width:380px;
+
+height:460px;
+
+background:white;
+
+border-radius:20px;
+
+display:none;
+
+flex-direction:column;
+
+overflow:hidden;
+
+box-shadow:0 10px 35px rgba(0,0,0,.2);
+
+animation:openChat .3s ease;
+
+z-index:9999;
+
+}
+
+
+
+
+#chat-header{
+
+
+background:#0A2A43;
+
+
+color:white;
+
+
+padding:20px;
+
+
+font-weight:bold;
+
+
+}
+
+
+
+
+#messages{
+
+
+flex:1;
+
+
+padding:20px;
+
+
+overflow-y:auto;
+
+
+}
+
+
+
+.bot{
+
+background:#eef3f8;
+
+padding:14px;
+
+border-radius:15px;
+
+margin-bottom:15px;
+
+animation:messageIn .3s ease;
+
+
+}
+
+
+.user{
+
+background:#0A2A43;
+
+color:white;
+
+padding:14px;
+
+border-radius:15px;
+
+margin-bottom:15px;
+
+margin-left:60px;
+
+animation:messageIn .3s ease;
+
+}
+
+
+@keyframes messageIn{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(10px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+.user{
+
+
+background:#0A2A43;
+
+
+color:white;
+
+
+padding:14px;
+
+
+border-radius:15px;
+
+
+margin-bottom:15px;
+
+
+margin-left:60px;
+
+
+}
+
+
+
+/* ======================================
+   AJUSTES FINALES DEMO SANSA
+   NO BORRAR
+====================================== */
+
+#input-area{
+
+
+display:flex;
+
+
+padding:15px;
+
+
+border-top:1px solid #ddd;
+
+
+}
+
+
+
+#user-input{
+
+
+flex:1;
+
+
+border-radius:25px;
+
+
+border:1px solid #ccc;
+
+
+padding:12px;
+
+
+}
+
+
+
+#input-area button{
+
+background:#0A2A43;
+
+color:white;
+
+border:none;
+
+height:45px;
+
+padding:0 22px;
+
+border-radius:25px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+
+#input-area button{
+
+box-shadow:0 4px 12px rgba(10,42,67,.25);
+
+}
+/* =========================
+   BOTÓN REPRESENTANTE
+========================= */
+
+
+.agent-button{
+
+
+    width:90%;
+
+
+    margin:15px auto;
+
+
+    display:block;
+
+
+
+    padding:14px 20px;
+
+
+
+    background:#0A2A43;
+
+
+    color:white;
+
+
+
+    border:none;
+
+
+    border-radius:30px;
+
+
+
+    font-size:15px;
+
+
+    font-weight:700;
+
+
+
+    cursor:pointer;
+
+
+
+    box-shadow:0 5px 15px rgba(0,0,0,.20);
+
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.agent-button:hover{
+
+
+    background:#174B73;
+
+
+    transform:translateY(-3px);
+
+
+}
+/* =========================
+   BOTÓN FLOTANTE ANIMADO
+========================= */
+
+
+#chat-button{
+
+animation:pulse 2s infinite;
+
+}
+
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+/* =========================
+   HEADER CHAT
+========================= */
+
+
+#chat-header{
+
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+
+font-size:17px;
+
+
+}
+
+
+
+.status{
+
+
+font-size:13px;
+
+font-weight:normal;
+
+
+}
+
+
+
+/* =========================
+   VENTANA ANIMADA
+========================= */
+
+
+#chat-window{
+
+
+animation:entrada .3s ease;
+
+
+}
+
+
+
+@keyframes entrada{
+
+
+from{
+
+
+opacity:0;
+
+transform:translateY(30px);
+
+
+}
+
+
+to{
+
+
+opacity:1;
+
+transform:translateY(0);
+
+
+}
+
+
+}
+
+
+
+/* =========================
+   BOTÓN REPRESENTANTE
+========================= */
+
+
+.agent-button{
+
+
+width:90%;
+
+margin:15px auto;
+
+display:block;
+
+
+padding:15px;
+
+
+background:linear-gradient(
+135deg,
+#0A2A43,
+#174B73
+);
+
+
+
+color:white;
+
+
+border:none;
+
+
+border-radius:30px;
+
+
+font-size:15px;
+
+
+font-weight:bold;
+
+
+cursor:pointer;
+
+
+
+box-shadow:
+0 8px 20px rgba(0,0,0,.25);
+
+
+
+animation:
+aparecer .4s ease;
+
+
+}
+
+
+
+.agent-button:hover{
+
+
+transform:scale(1.03);
+
+
+}
+
+
+
+@keyframes aparecer{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(15px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+/* =========================
+   ESCRIBIENDO
+========================= */
+
+
+.typing{
+
+
+display:flex;
+
+gap:5px;
+
+
+}
+
+
+
+.typing span{
+
+
+width:7px;
+
+height:7px;
+
+
+background:#0A2A43;
+
+
+border-radius:50%;
+
+
+animation:typing 1s infinite;
+
+
+}
+
+
+
+.typing span:nth-child(2){
+
+animation-delay:.2s;
+
+}
+
+
+.typing span:nth-child(3){
+
+animation-delay:.4s;
+
+}
+
+
+
+@keyframes typing{
+
+
+0%,100%{
+
+opacity:.3;
+
+transform:translateY(0);
+
+}
+
+
+50%{
+
+opacity:1;
+
+transform:translateY(-5px);
+
+}
+
+
+}
+.typing span{
+
+    animation: blink 1.4s infinite;
+
+}
+
+
+.typing span:nth-child(2){
+
+    animation-delay:.2s;
+
+}
+
+
+.typing span:nth-child(3){
+
+    animation-delay:.4s;
+
+}
+
+
+@keyframes blink{
+
+    0%{
+        opacity:0;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:0;
+    }
+
+}
+/* =========================
+   SKY HEADER
+========================= */
+
+
+#chat-header{
+
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+
+}
+
+
+.sky-title{
+
+
+font-size:20px;
+
+
+font-weight:bold;
+
+
+}
+
+
+
+.sky-status{
+
+
+font-size:13px;
+
+
+color:#4ade80;
+
+
+display:flex;
+
+
+align-items:center;
+
+
+gap:6px;
+
+
+margin-top:3px;
+
+
+}
+
+
+
+.sky-status span{
+
+
+width:8px;
+
+
+height:8px;
+
+
+background:#4ade80;
+
+
+border-radius:50%;
+
+
+display:inline-block;
+
+
+animation:onlinePulse 1.8s infinite;
+
+
+}
+
+
+
+@keyframes onlinePulse{
+
+
+0%{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+
+50%{
+
+transform:scale(1.3);
+
+opacity:.5;
+
+}
+
+
+100%{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+
+}
+
+
+.sky-status{
+
+    font-size:13px;
+    opacity:.9;
+
+}
+@keyframes openChat{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+#chat-window{
+
+    animation:openChat .3s ease;
+
+}
+
+.typing-box{
+
+display:flex;
+
+align-items:center;
+
+gap:5px;
+
+}
+
+
+
+.typing-box span{
+
+
+width:7px;
+
+height:7px;
+
+background:#0A2A43;
+
+border-radius:50%;
+
+animation:bounce 1.4s infinite;
+
+
+}
+
+
+
+.typing-box span:nth-child(2){
+
+animation-delay:.2s;
+
+}
+
+
+
+.typing-box span:nth-child(3){
+
+animation-delay:.4s;
+
+}
+
+
+
+@keyframes bounce{
+
+
+0%,80%,100%{
+
+transform:translateY(0);
+
+}
+
+
+40%{
+
+transform:translateY(-6px);
+
+}
+
+
+}
+/* =========================
+   SKY AVATAR
+========================= */
+
+
+.welcome{
+
+display:flex;
+
+gap:12px;
+
+align-items:flex-start;
+
+}
+
+
+
+.sky-avatar{
+
+width:50px;
+height:50px;
+
+border-radius:50%;
+
+background:#0A2A43;
+
+color:white;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-size:14px;
+
+font-weight:bold;
+
+letter-spacing:1px;
+
+}
+
+.sky-title{
+
+font-size:20px;
+
+font-weight:bold;
+
+
+}
+
+
+.sky-status{
+
+font-size:13px;
+
+opacity:.9;
+
+
+}
+
+.cards div{
+
+
+transition:.3s;
+
+
+}
+
+
+.cards div:hover{
+
+
+transform:translateY(-10px);
+
+
+box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+
+}
+
+.hero button{
+
+
+cursor:pointer;
+
+transition:.3s;
+
+
+}
+
+
+.hero button:hover{
+
+
+transform:scale(1.05);
+
+
+}
+
+#chat-window{
+
+
+backdrop-filter:blur(10px);
+
+
+}
+
+/* =========================
+   AVIÓN SVG SANSA
+========================= */
+
+
+video{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+z-index:-2;
+
+}
+
+#close-chat{
+
+
+position:absolute;
+
+
+top:12px;
+
+
+right:15px;
+
+
+
+background:rgba(255,255,255,.15);
+
+
+
+border:none;
+
+
+width:28px;
+
+
+height:28px;
+
+
+
+border-radius:50%;
+
+
+
+color:white;
+
+
+
+font-size:18px;
+
+
+
+cursor:pointer;
+
+
+
+display:flex;
+
+
+
+align-items:center;
+
+
+
+justify-content:center;
+
+
+
+transition:.3s;
+
+
+
+}
+
+
+
+#close-chat:hover{
+
+
+background:white;
+
+
+color:#0A2A43;
+
+
+}
+
+
+#chat-header{
+
+position:relative;
+
+display:flex;
+
+align-items:center;
+
+padding:20px;
+
+background:#0A2A43;
+
+color:white;
+
+}
+
+.sky-info{
+
+display:flex;
+
+flex-direction:column;
+
+}
+.welcome{
+
+background:#eef3f8;
+
+display:flex;
+
+align-items:flex-start;
+
+gap:12px;
+
+}
+#input-area button{
+
+background:#F6A623 !important;
+
+color:white;
+
+font-weight:bold;
+
+}
+
+
+#input-area button:hover{
+
+background:#d98f00 !important;
+
+}
+#input-area button{
+
+background:#0A2A43 !important;
+
+color:white !important;
+
+margin-left:10px !important;
+
+border:none !important;
+
+border-radius:25px !important;
+
+padding:12px 20px !important;
+
+box-shadow:0 4px 12px rgba(10,42,67,.25) !important;
+
+}
+
+
+#input-area button:hover{
+
+background:#174B73 !important;
+
+}
+/* ======================================
+   BURBUJA SKY
+====================================== */
+
+#sky-bubble{
+
+    position:fixed;
+
+    right:120px;
+
+    bottom:45px;
+
+    background:white;
+
+    padding:14px 18px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+
+    width:240px;
+
+    cursor:pointer;
+
+    z-index:9998;
+
+    animation:bubbleFloat 3s ease-in-out infinite;
+
+}
+
+#sky-bubble::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:-10px;
+
+    bottom:20px;
+
+    width:20px;
+
+    height:20px;
+
+    background:white;
+
+    transform:rotate(45deg);
+
+}
+
+.bubble-title{
+
+    font-weight:bold;
+
+    color:#0A2A43;
+
+    margin-bottom:6px;
+
+    font-size:15px;
+
+}
+
+.bubble-text{
+
+    color:#555;
+
+    font-size:14px;
+
+}
+
+@keyframes bubbleFloat{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-6px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* =========================
+   HERO VIDEO FINAL
+========================= */
+
+
+.hero{
+
+position:relative;
+
+height:680px;
+
+overflow:hidden;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+text-align:center;
+
+}
+
+
+
+.hero-video{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+z-index:0;
+
+pointer-events:none;
+
+}
+
+
+
+.hero-overlay{
+
+position:absolute;
+
+inset:0;
+
+background:rgba(0,0,0,.35);
+
+z-index:1;
+
+}
+
+
+
+.hero-content{
+
+position:relative;
+
+z-index:2;
+
+color:white;
+
+}
+
+
+
+.hero-content h1{
+
+font-size:58px;
+
+margin-bottom:20px;
+
+}
+
+
+
+.hero-content p{
+
+font-size:22px;
+
+}
+
+/* =========================
+   BOOKING CARD FINAL
+========================= */
+
+.booking-card{
+
+
+position:absolute;
+bottom:-80px;
+left:50%;
+transform:translateX(-50%);
+z-index:3;
+background:white;
+width:90%;
+max-width:1100px;
+padding:25px;
+border-radius:25px;
+display:flex;
+gap:20px;
+align-items:center;
+justify-content:center;
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+}
+
+
+
+.field{
+
+display:flex;
+
+flex-direction:column;
+
+}
+
+
+
+.field label{
+
+font-size:12px;
+
+font-weight:bold;
+
+}
+
+
+
+.field input{
+
+padding:14px;
+
+border-radius:12px;
+
+border:1px solid #ddd;
+
+}
+
+
+
+.search-flight{
+
+background:#0A2A43;
+
+color:white;
+
+border:none;
+
+padding:15px 30px;
+
+border-radius:15px;
+
+cursor:pointer;
+
+}
+/* =========================
+   CHAT SIEMPRE ENCIMA
+========================= */
+
+
+#chat-button{
+
+    position:fixed;
+
+    z-index:9999;
+
+}
+
+
+#chat-window{
+
+    position:fixed;
+
+    z-index:9999;
+
+}
+
+
+#sky-bubble{
+
+    position:fixed;
+
+    z-index:9999;
+
+}

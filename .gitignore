@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Archivos antiguos del prototipo
+app.py
+knowledge_base.txt
+sansa_knowledge_base.docx
+knowledge_engine_old.py
